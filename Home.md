@@ -38,7 +38,7 @@ Incorporating the user interface (UI) design and enhancing user experience were 
 **Page Layouts:** The arrangement of elements across the pages was thoughtfully crafted to ensure logical flow and ease of navigation. Each page’s layout was optimized to present information and features in a clear and organized manner. The goal was to create a user-friendly environment that allows users to quickly ccess the desired functionalities without confusion.
 
 Check for Figma Design:
-https://www.figma.com/file/1mpapgvUrkUQc7H1jkMKZN/Untitled?type=design&node-id=0-1&mode=design&t=BNEU4Q9Zb4GjUoES-0
+https:https://www.figma.com/file/UuyHKmKUd8t37MLCsUDwpk/HrPlatformCeren?type=design&node-id=0-1&mode=design&t=RVKCp3cHKSl3eNRx-0
 
 **Color Palette:** The selection of a harmonious color palette played a significant role in shaping the platform’s visual identity. Colors were chosen to evoke specific emotions and associations while ensuring readability and contrast. The color scheme was consistently applied throughout the platform to maintain coherence and establish a recognizable brand presence.
 
